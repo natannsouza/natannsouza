@@ -5,8 +5,6 @@
 
 ### Software Analyst | DevOps & AI
 
-*Beyond code. Building systems, automating processes and exploring intelligence.*
-
 </div>
 
 ---
