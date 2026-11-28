@@ -1,32 +1,81 @@
-<h1 align="left">Natan de Souza - Software Developer </h1>
 
-###
+<div align="center">
 
-<h3 align="left">🛠 Language and tools</h3>
+# NATAN DE SOUZA
 
-###
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="40" alt="dotnetcore logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="bash logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
+### Software Analyst | DevOps & AI
+
+*Beyond code. Building systems, automating processes and exploring intelligence.*
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1500&color=58A6FF&center=true&vCenter=true&width=600&lines=Software+Development;Infrastructure+%26+Automation;Artificial+Intelligence;Continuous+Learning" alt="Typing SVG" />
+
 </div>
 
-###
+---
+
+### 01 / About
+
+Technology is more than writing code.
+
+My interests lie at the intersection of software development,
+infrastructure, automation and artificial intelligence.
+
+Exploring how these disciplines work together to build
+efficient, scalable and reliable solutions.
+
+### 02 / Technology Stack
+
+**Software Development**
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=dotnet,cs,python,angular" />
+</div>
+
+**DevOps & Infrastructure**
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=docker,git,azure,linux,bash" />
+</div>
+
+**Data & Storage**
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres" />
+</div>
+
+### 03 / Areas of Interest
+
+```yaml
+software:
+  - Backend Development
+  - Software Architecture
+  - API Integration
+
+devops:
+  - Infrastructure
+  - Containerization
+  - CI/CD
+  - Process Automation
+
+artificial_intelligence:
+  - AI-assisted Development
+  - Intelligent Automation
+  - LLM Integration
+  - AI Agents
+```
+
+### 04 / Engineering Mindset
+
+- Build with purpose.
+- Automate what is repetitive.
+- Keep complexity under control.
+- Understand the system, not just the code.
+- Adapt as technology evolves.
+
+---
+
+<div align="center">
+
+`DEVELOP` · `INTEGRATE` · `AUTOMATE` · `EVOLVE`
+
+</div>
