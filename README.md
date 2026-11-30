@@ -37,7 +37,7 @@ Combining software development, infrastructure, automation and artificial intell
 
 <table width="100%">
   <tr>
-    <td valign="top" width="50%">
+    <td valign="top" width="33%">
       <h3>Areas of Interest</h3>
       <strong>Software Development</strong>
       <ul>
@@ -57,7 +57,7 @@ Combining software development, infrastructure, automation and artificial intell
         <li>LLM Integration & AI Agents</li>
       </ul>
     </td>
-    <td valign="top" width="50%">
+    <td valign="top" width="34%">
       <h3>Engineering Mindset</h3>
       <ul>
         <li>Build with purpose.</li>
@@ -65,6 +65,21 @@ Combining software development, infrastructure, automation and artificial intell
         <li>Keep complexity under control.</li>
         <li>Understand the system, not just the code.</li>
         <li>Adapt as technology evolves.</li>
+      </ul>
+    </td>
+    <td valign="top" width="33%">
+      <h3>Currently Learning</h3>
+      <strong>Cloud Computing</strong>
+      <ul>
+        <li>Microsoft Azure</li>
+        <li>Cloud Architecture</li>
+      </ul>
+      <strong>AI-Driven Development</strong>
+      <ul>
+        <li>Spec-Driven Development (SDD)</li>
+        <li>Context Engineering</li>
+        <li>Agentic Coding</li>
+        <li>AI-assisted Software Engineering</li>
       </ul>
     </td>
   </tr>
