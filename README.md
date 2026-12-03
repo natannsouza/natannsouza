@@ -5,8 +5,6 @@
 
 ### Software Analyst | DevOps & AI
 
-Combining software development, infrastructure, automation and artificial intelligence to build efficient, scalable and reliable solutions.
-
 </div>
 
 ---
