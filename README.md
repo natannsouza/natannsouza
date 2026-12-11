@@ -4,7 +4,7 @@
 
 My interests span backend development, software architecture,
 cloud infrastructure and artificial intelligence. I'm currently
-exploring Azure, Context Engineering and Spec-Driven Development
+exploring Azure and AWS, Context Engineering and Spec-Driven Development
 to build better software through automation and AI.
 
 ---
